@@ -17,7 +17,7 @@ export default function Intro() {
       </p>
 
       <button
-        onClick={() => router.push("/login")}
+        onClick={() => router.push("/auth")}
         className="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:scale-105 transition"
       >
         Get Started
